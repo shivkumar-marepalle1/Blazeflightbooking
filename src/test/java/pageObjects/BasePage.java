@@ -14,5 +14,7 @@ public abstract class BasePage {
         this.driver = driver;
         this.waitUtils = new WaitUtils(driver);
         PageFactory.initElements(driver, this);
+        System.out.println("this is driver ");
     }
+   
 }
